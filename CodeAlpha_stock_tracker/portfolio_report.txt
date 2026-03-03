@@ -1,0 +1,17 @@
+==================================================
+STOCK PORTFOLIO REPORT
+==================================================
+
+AMZN:
+  Quantity: 50 shares
+  Price per share: $150
+  Total Investment: $7500
+
+AAPL:
+  Quantity: 15 shares
+  Price per share: $180
+  Total Investment: $2700
+
+==================================================
+TOTAL PORTFOLIO VALUE: $10200
+==================================================
